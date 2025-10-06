@@ -1,0 +1,70 @@
+/* Estilos básicos para la página de ejemplo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fb;
+  color: #222;
+  line-height: 1.6;
+  padding: 24px;
+}
+header, footer {
+  background-color: #0a3d91;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+h1, h2, h3 {
+  color: #0a3d91;
+  margin-bottom: 12px;
+}
+a {
+  color: #0a3d91;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  color: #ff6600;
+}
+section, article, aside {
+  margin-bottom: 20px;
+  padding: 16px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+ul {
+  margin-left: 20px;
+}
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #45a049;
+}

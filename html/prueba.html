@@ -1,0 +1,51 @@
+<link rel="stylesheet" href="estilos.css">
+
+<form action="/procesar" method="POST">
+  <fieldset>
+    <legend>Contacto</legend>
+
+    <label for="nombre">Nombre y apellido:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+
+    <label for="correo">Correo:</label>
+    <input type="email" id="correo" name="correo" placeholder="tucorreo@mail.com">
+
+    <label for="cantidad">Nomero:</label>
+    <input type="number" id="cantidad" name="cantidad" min="2" max="10">
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+    <label for="fecha-evento">Fecha del evento:</label>
+        <input type="date" id="fecha-evento" name="fecha-evento"
+               value="2025-09-24">
+
+    <label for="color">Color favorito:</label>
+    <select id="color" name="color">
+      <option>Rojo</option>
+      <option>Azul</option>
+      <option>Verde</option>
+      <option>Naranja</option>
+    </select>
+
+    <input type="radio" id="opcion1" name="grupo-radio" value="valor1">
+    <label for="opcion1">Opción 1</label>
+
+    <input type="radio" id="opcion2" name="grupo-radio" value="valor2">
+    <label for="opcion2">Opción 2</label>
+
+    <input type="radio" id="opcion3" name="grupo-radio" value="valor3">
+    <label for="opcion3">Opción 3</label>
+
+
+    <label>
+      <input type="checkbox" name="acepta" required> Acepto términos
+    </label>
+
+    <p style="color:rgb(200, 0, 255);">Texto rojo</p>
+
+    <p>Texto rojo</p>
+
+    <button type="submit">Enviar</button>
+  </fieldset>
+</form>

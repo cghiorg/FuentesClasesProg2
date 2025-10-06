@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejemplo HTML + CSS</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Página de Ejemplo</h1>
+    <nav>
+      <a href="#articulo">Artículo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Lista de compras</h2>
+      <ul>
+        <li>Manzanas</li>
+        <li>Pan</li>
+        <li>Leche</li>
+      </ul>
+    </section>
+
+    <article id="articulo">
+      <h2>Artículo destacado</h2>
+      <p>Este es un <strong>texto importante</strong> y <em>este está enfatizado</em>.</p>
+      <figure>
+        <img src="https://via.placeholder.com/300x150" alt="Imagen de ejemplo">
+        <figcaption>Figura con pie de foto.</figcaption>
+      </figure>
+    </article>
+
+    <aside>
+      <h3>Notas</h3>
+      <p>Información adicional o anuncios aquí.</p>
+    </aside>
+
+    <section id="contacto">
+      <h2>Formulario de contacto</h2>
+      <form action="/procesar" method="POST">
+        <fieldset>
+          <legend>Contacto</legend>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" name="correo" placeholder="tu@mail.com">
+          <button type="submit">Enviar</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ejemplo</p>
+  </footer>
+</body>
+</html>
